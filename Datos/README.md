@@ -1,3 +1,10 @@
+# Datos del proyecto
+
+Todos los archivos son CSV (UTF-8, coma como separador). Se generaron a partir del código de
+`Python/` (`red.py`, `controladores.py`, `simulacion.py`) y de las corridas de `Python/experimentos.py`
+y `Experimentos/`; **no** provienen del Excel original de aforos. Si el equipo conserva ese
+Excel, se puede agregar aquí como `aforos_originales.xlsx`.
+
 ## Entradas del modelo
 | Archivo | Contenido |
 |---|---|

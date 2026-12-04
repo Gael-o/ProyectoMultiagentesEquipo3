@@ -17,13 +17,14 @@ Simulación multiagente en Python y visualización 3D en tiempo real en Unity de
 
 | Entregable | Ubicación |
 |---|---|
-| Reporte técnico final (PDF) | `Documentacion_final/` |
+| Reporte técnico final (PDF) | `Documentacion_final/Equipo3_SEMEX_ReporteFinal.pdf` |
 | Presentación final | `Presentacion_Final/` |
 | Video de Unity conectado a Python | `Video_Unity/Video_unity.mp4` |
 | Simulación baja | https://youtu.be/VtoCQ7MRSc8 |
 | Simulación media | https://youtu.be/wkDyk5DNUuE |
 | Simulación desbalanceada | https://youtu.be/ETZVd3EzDmA |
 | Simulación alta | https://youtu.be/KKzeOwzGhDo |
+| Proyecto final de Unity (Google Drive) | https://drive.google.com/drive/folders/1D0QzAFh_imDUb1mDfF0obwY5lsa66wpX?usp=sharing |
 | Notebook (Colab/Jupyter) | `Notebooks/Corredor_AgentesTrafico_SEMEX (2).ipynb` |
 
 ## Descripción de la solución
@@ -60,7 +61,7 @@ ProyectoMultiagentesEquipo3/
 ├── Codigo_Unity/            # ClienteCorredorCubos.cs y mapa_corredor.json
 ├── Prefabs_Escenario/        # reto 2.unitypackage (prefabs y escena)
 ├── Datos/                      # parámetros, demanda, matrices OD y CSV de resultados (ver Datos/README.md)
-├── Experimentos_reporte/       # scripts que reproducen los resultados nuevos del reporte
+├── Experimentos/ # scripts que reproducen los resultados nuevos del reporte
 ├── Graficas_Y_Tablas/          # Figuras 1–5, Tablas 1–4 y videos de simulación
 ├── Presentacion_Final/         # presentación ante SEMEX
 ├── Documentacion_final/        # reporte técnico final (PDF)
@@ -73,7 +74,7 @@ Archivos de `Python/`: `red.py` (geometría y celdas), `agentes.py` (vehículos 
 
 1. Python 3.11 o superior.
 2. Dependencias: `pip install -r requirements.txt` (numpy, pandas, matplotlib).
-3. Para la visualización: Unity (usa la versión con la que se creó el `.unitypackage`; el proyecto se probó con el cliente `ClienteCorredorCubos.cs`).
+3. Para la visualización: Unity 6 (la escena se construyó en Unity 6; el cliente es `Codigo_Unity/ClienteCorredorCubos.cs`).
 
 ## Ejecución
 
@@ -94,7 +95,7 @@ También se puede abrir el notebook en Google Colab y ejecutar todas las celdas.
 1. Generar el mapa: `cd Python && python exportar_mapa.py` (crea `mapa_corredor.json`; ya hay una copia en `Codigo_Unity/`).
 2. Iniciar el servidor: `cd Python && python server.py` (escucha en `127.0.0.1:5000`; con el controlador **Q** entrena 30 episodios antes de simular).
 3. Opcional, probar sin Unity: `python test_cliente.py`.
-4. En Unity: crear un proyecto, importar `Prefabs_Escenario/reto 2.unitypackage` (Assets → Import Package → Custom Package), agregar `Codigo_Unity/ClienteCorredorCubos.cs` a un objeto vacío de la escena y copiar `mapa_corredor.json` a la raíz del proyecto de Unity (o poner la ruta completa en `Ruta Json Mapa`).
+4. En Unity: abrir el proyecto final descargado de Google Drive (ver Enlaces), o bien crear un proyecto e importar `Prefabs_Escenario/reto 2.unitypackage` (Assets → Import Package → Custom Package), agregar `Codigo_Unity/ClienteCorredorCubos.cs` a un objeto vacío de la escena y copiar `mapa_corredor.json` a la raíz del proyecto de Unity (o poner la ruta completa en `Ruta Json Mapa`).
 5. En el Inspector del script asignar `Prefabs Vehiculos` y `Prefab Semaforo` (de los prefabs importados), y elegir `Escenario` (`baja`, `media`, `desbalanceada`, `alta`), `Controlador` (`Fijo`, `Heurística`, `Q`) y `Semilla`.
 6. Dejar el servidor corriendo y presionar **Play**; Unity envía `RESET` y luego `STEP` cada `Intervalo Paso` segundos.
 
@@ -102,9 +103,9 @@ Protocolo: JSON por línea sobre TCP; comandos `PING`, `RESET`, `STEP`, `STATE`.
 
 ### 3. Reproducir los experimentos del reporte
 
-Ver `Experimentos_reporte/README.md` (orden de ejecución de los scripts, figuras y videos).
+Ver `Experimentos/README.txt` (orden de ejecución de los scripts, figuras y videos).
 
 ## Notas
 
-* Los archivos pesados (presentación ~32 MB y videos) no superan el límite de 100 MB de GitHub, por lo que no se usa Git LFS.
+* El proyecto completo de Unity se comparte como enlace externo de descarga en Google Drive (ver la tabla de Enlaces y `Prefabs_Escenario/Link_unity_final.txt`). El resto de los archivos pesados (presentación ~32 MB y videos) no superan el límite de 100 MB de GitHub, por lo que no se usa Git LFS.
 * Los CSV de `Datos/` se generaron a partir del código y de las corridas del equipo (ver `Datos/README.md`).
