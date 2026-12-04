@@ -108,7 +108,7 @@ class SimulacionCorredor:
     # @title
 # ===== 8. Escenarios de demanda =====
 # Selector: escenario que se muestra en el detalle (y después en la animación)
-ESCENARIO = "media"          # "baja" | "media" | "desbalanceada"
+ESCENARIO = "media"          # "baja" | "media" | "desbalanceada" | "alta"
 
 SEMILLAS = [11, 22, 33, 44, 55]    # las mismas para todos los controladores
 PASOS_EXPERIMENTO = 3600           # 1 hora simulada
@@ -120,6 +120,7 @@ ESCENARIOS = {
     "baja":          {"nombre": "A. Demanda baja",          "eje": 0.20, "transversal": 0.20},
     "media":         {"nombre": "B. Demanda media",         "eje": 0.40, "transversal": 0.40},
     "desbalanceada": {"nombre": "C. Demanda desbalanceada", "eje": 0.70, "transversal": 0.15},
+    "alta":          {"nombre": "D. Demanda alta",          "eje": 0.50, "transversal": 0.50},   # por encima de la saturación (~45 %)
 }
 CONTROLADORES = {"Fijo": crear_controladores_fijos, "Heurística": crear_controladores_heuristicos}
 
