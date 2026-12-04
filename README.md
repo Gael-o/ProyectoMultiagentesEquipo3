@@ -57,8 +57,8 @@ ProyectoMultiagentesEquipo3/
 ├── requirements.txt            # dependencias de Python
 ├── Python/                     # simulación modular, controladores, servidor TCP y experimentos
 ├── Notebooks/                  # notebook de Colab/Jupyter (código completo del modelo)
-├── Codigo_de_unity/            # ClienteCorredorCubos.cs y mapa_corredor.json
-├── Prefabs_y_escenario/        # reto 2.unitypackage (prefabs y escena)
+├── Codigo_Unity/            # ClienteCorredorCubos.cs y mapa_corredor.json
+├── Prefabs_Escenario/        # reto 2.unitypackage (prefabs y escena)
 ├── Datos/                      # parámetros, demanda, matrices OD y CSV de resultados (ver Datos/README.md)
 ├── Experimentos_reporte/       # scripts que reproducen los resultados nuevos del reporte
 ├── Graficas_Y_Tablas/          # Figuras 1–5, Tablas 1–4 y videos de simulación
@@ -91,10 +91,10 @@ También se puede abrir el notebook en Google Colab y ejecutar todas las celdas.
 
 ### 2. Conexión Python ↔ Unity
 
-1. Generar el mapa: `cd Python && python exportar_mapa.py` (crea `mapa_corredor.json`; ya hay una copia en `Codigo_de_unity/`).
+1. Generar el mapa: `cd Python && python exportar_mapa.py` (crea `mapa_corredor.json`; ya hay una copia en `Codigo_Unity/`).
 2. Iniciar el servidor: `cd Python && python server.py` (escucha en `127.0.0.1:5000`; con el controlador **Q** entrena 30 episodios antes de simular).
 3. Opcional, probar sin Unity: `python test_cliente.py`.
-4. En Unity: crear un proyecto, importar `Prefabs_y_escenario/reto 2.unitypackage` (Assets → Import Package → Custom Package), agregar `Codigo_de_unity/ClienteCorredorCubos.cs` a un objeto vacío de la escena y copiar `mapa_corredor.json` a la raíz del proyecto de Unity (o poner la ruta completa en `Ruta Json Mapa`).
+4. En Unity: crear un proyecto, importar `Prefabs_Escenario/reto 2.unitypackage` (Assets → Import Package → Custom Package), agregar `Codigo_Unity/ClienteCorredorCubos.cs` a un objeto vacío de la escena y copiar `mapa_corredor.json` a la raíz del proyecto de Unity (o poner la ruta completa en `Ruta Json Mapa`).
 5. En el Inspector del script asignar `Prefabs Vehiculos` y `Prefab Semaforo` (de los prefabs importados), y elegir `Escenario` (`baja`, `media`, `desbalanceada`, `alta`), `Controlador` (`Fijo`, `Heurística`, `Q`) y `Semilla`.
 6. Dejar el servidor corriendo y presionar **Play**; Unity envía `RESET` y luego `STEP` cada `Intervalo Paso` segundos.
 
