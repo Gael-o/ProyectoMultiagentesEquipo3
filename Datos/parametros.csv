@@ -1,0 +1,34 @@
+componente,parametro,valor
+fijo,verde_I01_s,25 (cada grupo)
+fijo,verde_I02_s,30 (cada grupo)
+fijo,verde_I06_s,25 (cada grupo)
+general,amarillo_s,3
+general,todo_rojo_s,2
+general,paso_s,1
+general,largo_carril_celdas,10
+general,celdas_red,318
+heuristica,peso_volumen,0.2
+heuristica,peso_ocupacion,0.2
+heuristica,peso_fila,0.3
+heuristica,peso_espera,0.3
+heuristica,V_ref_veh_h,1800.0
+heuristica,Q_ref_celdas,10
+heuristica,E_ref_s,300.0
+heuristica,verde_min_s,10
+heuristica,verde_max_s_con_rojo_esperando,50
+heuristica,delta,0.1
+qlearning,gamma_por_bloque_5s,0.9
+qlearning,alfa,"max(0.1, 1/n(s,a))"
+qlearning,alfa_min,0.1
+qlearning,epsilon_inicial,0.3
+qlearning,epsilon_final,0.02
+qlearning,prob_exploracion_guiada,0.5
+qlearning,lambda_equidad,0.5
+qlearning,lambda_cambio,1.0
+qlearning,episodios_entrenamiento,30
+qlearning,semilla_entrenamiento_inicial,1000
+qlearning,escenarios_entrenamiento,"baja,media,desbalanceada"
+qlearning,estados_posibles,11664
+evaluacion,semillas,"11,22,33,44,55"
+evaluacion,pasos_por_corrida,3600
+evaluacion,calentamiento_s,300

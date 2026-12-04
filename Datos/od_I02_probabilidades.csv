@@ -1,0 +1,5 @@
+origen,destino,probabilidad
+SO,NE,1.0
+NE,SO,1.0
+NO,SE,1.0
+SE,NO,1.0

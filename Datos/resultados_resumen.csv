@@ -1,0 +1,13 @@
+escenario,controlador,espera_media_s,desv_est_s,mejora_vs_fijo_%
+alta,Fijo,90.16,16.77,0.0
+alta,Heurística,94.93,38.56,-5.29
+alta,Q-Learning,54.98,17.62,39.02
+baja,Fijo,21.55,0.52,0.0
+baja,Heurística,16.88,0.5,21.67
+baja,Q-Learning,19.32,0.83,10.34
+desbalanceada,Fijo,31.7,2.22,0.0
+desbalanceada,Heurística,14.82,0.54,53.25
+desbalanceada,Q-Learning,17.64,0.84,44.35
+media,Fijo,33.58,6.64,0.0
+media,Heurística,19.74,2.02,41.22
+media,Q-Learning,23.36,1.05,30.44

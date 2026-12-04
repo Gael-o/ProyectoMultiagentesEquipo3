@@ -1,0 +1,17 @@
+origen,destino,probabilidad
+SE,NO,0.5
+SE,SO,0.3
+SE,NE,0.14
+SE,SE,0.06
+NO,SE,0.48
+NO,NE,0.33
+NO,SO,0.13
+NO,NO,0.06
+SO,NO,0.5
+SO,NE,0.24
+SO,SE,0.2
+SO,SO,0.06
+NE,SO,0.62
+NE,SE,0.2
+NE,NO,0.12
+NE,NE,0.06

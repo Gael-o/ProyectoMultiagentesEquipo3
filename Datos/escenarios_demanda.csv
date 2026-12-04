@@ -1,0 +1,5 @@
+escenario,nombre,factor_eje,factor_transversal,eje_veh_h,transversales_veh_h,total_veh_h
+baja,A. Demanda baja,0.2,0.2,181,635,816
+media,B. Demanda media,0.4,0.4,362,1270,1632
+desbalanceada,C. Demanda desbalanceada,0.7,0.15,634,476,1110
+alta,D. Demanda alta,0.5,0.5,452,1587,2040
