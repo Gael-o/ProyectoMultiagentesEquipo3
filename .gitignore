@@ -1,0 +1,30 @@
+# Python y Spyder
+__pycache__/
+*.py[cod]
+*$py.class
+.spyproject/
+.spyderproject/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Unity (en caso de abrir o probar carpetas de proyecto)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.pidb
+*.booproj
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
